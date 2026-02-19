@@ -504,9 +504,9 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 | Field | Details |
 |-------|---------|
 | **Author** | *Your Name* |
-| **Email** | *your.email@example.com* |
+| **Email** | *amaanalidoddamani20@example.com* |
 | **GitHub** | [github.com/AMAANALI70](https://github.com/AMAANALI70) |
-| **LinkedIn** | [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile) |
+| **LinkedIn** | [linkedin.com/in/your-profile](https://www.linkedin.com/in/amaan-ali-doddamani-42b598293/) |
 
 ---
 
