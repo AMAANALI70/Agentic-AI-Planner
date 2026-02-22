@@ -362,10 +362,10 @@ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
 
 | Field       | Details                                         |
 | ----------- | ----------------------------------------------- |
-| **Author**  | *Your Name*                                     |
-| **Email**   | *your.email@example.com*                        |
-| **GitHub**  | [github.com/your-username](https://github.com/AMAANALI70) |
-| **LinkedIn**| [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile) |
+| **Author**  | *Amaan Ali Doddamani*                                     |
+| **Email**   | *amaanalidoddamani05@gmail.com*                        |
+| **GitHub**  | [github.com/](https://github.com/AMAANALI70) |
+| **LinkedIn**| [linkedin.com/in/](https://www.linkedin.com/in/amaan-ali-doddamani-42b598293/) |
 
 ---
 
